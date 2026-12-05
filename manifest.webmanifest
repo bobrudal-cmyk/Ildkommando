@@ -1,0 +1,13 @@
+{
+  "name": "DFS skytekommando",
+  "short_name": "Skytekommando",
+  "description": "Skytekommando for trening med justerbar skytertid.",
+  "start_url": "./dfs-skytekommando.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "nb-NO",
+  "orientation": "any",
+  "icons": []
+}
